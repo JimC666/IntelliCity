@@ -20,21 +20,19 @@ class LLMModel:
 
 
 PRESET_MODELS: list[LLMModel] = [
-    LLMModel("DeepSeek-V3", "DeepSeek", "deepseek-chat",
+    LLMModel("DeepSeek V4-Pro", "DeepSeek", "deepseek-v4-pro",
              "https://api.deepseek.com"),
-    LLMModel("DeepSeek-R1", "DeepSeek", "deepseek-reasoner",
+    LLMModel("DeepSeek V4-Flash", "DeepSeek", "deepseek-v4-flash",
              "https://api.deepseek.com"),
-    LLMModel("通义千问-Plus", "阿里云", "qwen-plus",
+    LLMModel("通义千问 Qwen3-Max", "阿里云", "qwen3-max",
              "https://dashscope.aliyuncs.com/compatible-mode/v1"),
-    LLMModel("通义千问-Max", "阿里云", "qwen-max",
+    LLMModel("通义千问 Qwen-Plus", "阿里云", "qwen-plus",
              "https://dashscope.aliyuncs.com/compatible-mode/v1"),
-    LLMModel("智谱 GLM-4", "智谱AI", "glm-4",
+    LLMModel("智谱 GLM-5", "智谱AI", "glm-5",
              "https://open.bigmodel.cn/api/paas/v4"),
-    LLMModel("智谱 GLM-4-Flash", "智谱AI", "glm-4-flash",
+    LLMModel("智谱 GLM-4.5-Flash", "智谱AI", "glm-4.5-flash",
              "https://open.bigmodel.cn/api/paas/v4"),
-    LLMModel("Kimi (Moonshot-8K)", "月之暗面", "moonshot-v1-8k",
-             "https://api.moonshot.cn/v1"),
-    LLMModel("Kimi (Moonshot-32K)", "月之暗面", "moonshot-v1-32k",
+    LLMModel("Kimi K3", "月之暗面", "kimi-k3",
              "https://api.moonshot.cn/v1"),
 ]
 
